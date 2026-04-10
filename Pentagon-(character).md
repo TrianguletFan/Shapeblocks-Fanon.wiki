@@ -1,0 +1,1 @@
+**Pentagon** is a character in Shapeblocks.
