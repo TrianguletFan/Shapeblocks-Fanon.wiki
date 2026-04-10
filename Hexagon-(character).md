@@ -1,1 +1,1 @@
-**Hexagon** is a character in Shapeblocks. He loves bee's and honey!
+**Hexagon** is a character in Shapeblocks. He loves bees and honey!
